@@ -47,7 +47,7 @@ Translation status: draft
 <a id="img_consensus_messages"></a>
 <figure class="diagram" style="width: 50%">
 
-![一个正在接收消息的节点示意图。](images/diagrams/consensus-messages.svg)
+![一个正在接收消息的节点示意图。](../images/diagrams/consensus-messages.svg)
 
 <figcaption>
 
