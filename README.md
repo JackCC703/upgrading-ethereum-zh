@@ -1,31 +1,42 @@
 # Upgrading Ethereum 中文翻译
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
-[![Translation status](https://img.shields.io/badge/status-preparing-blue.svg)](#翻译进度)
+[![Translation status](https://img.shields.io/badge/status-consensus_draft_available-brightgreen.svg)](#项目状态)
 
 这是 Ben Edgington（[@benjaminion](https://github.com/benjaminion)）所著
 [*Upgrading Ethereum*](https://eth2book.info/latest/) 的非官方中文翻译项目。
 
-项目将从 **Part 2: Technical Overview** 中的 **Consensus** 章节开始，目标是在忠实保留原文技术含义的前提下，帮助中文读者理解以太坊权益证明共识、LMD-GHOST、Casper FFG 与 Gasper 的设计。
+项目目前从 **Part 2: Technical Overview** 中的 **Consensus** 章节开始翻译，目标是在忠实保留原文技术含义的前提下，帮助中文读者理解以太坊权益证明共识、LMD-GHOST、Casper FFG 与 Gasper 的设计。
 
 > [!IMPORTANT]
 > 原作者已提醒：书中相当一部分内容基于较早的协议版本。Consensus 章节仍基本准确，适合作为共识机制设计的入门材料，但本译文不能替代最新的以太坊规范。涉及当前协议行为时，请以 [`ethereum/consensus-specs`](https://github.com/ethereum/consensus-specs) 为准。
 
+## 阅读译文
+
+当前已发布 Consensus 前四个小节的中文初稿：
+
+- [在线阅读 PDF](upgrading-ethereum-consensus-zh.pdf)（42 页）
+- [直接下载 PDF](https://raw.githubusercontent.com/JackCC703/upgrading-ethereum-zh/main/upgrading-ethereum-consensus-zh.pdf)
+- [按小节阅读 Markdown 译文](translation/consensus/)
+
+> [!NOTE]
+> 这是阶段性成果，只包含 Preliminaries、Overview、LMD-GHOST 和 Casper FFG，并非整本书或完整 Consensus 章节的中文翻译。当前译文状态为初稿，欢迎提出技术与语言方面的改进建议。
+
 ## 项目状态
 
-当前处于**翻译准备阶段**：仓库结构、许可证、术语约定和翻译流程已经建立，尚未开始翻译正文。
+Consensus 前四个小节已完成中文初稿，并已制作原书风格的 PDF。Gasper、Issues and Fixes 与 Weak Subjectivity 尚未开始。
 
 第一阶段只包含 Consensus 章节：
 
-| 小节 | 状态 |
-| --- | --- |
-| Preliminaries | 未开始 |
-| Overview | 未开始 |
-| LMD-GHOST | 未开始 |
-| Casper FFG | 未开始 |
-| Gasper | 未开始 |
-| Issues and Fixes | 未开始 |
-| Weak Subjectivity | 未开始 |
+| 小节 | 状态 | 译文 |
+| --- | --- | --- |
+| Preliminaries / 预备知识 | 中文初稿完成 | [阅读](translation/consensus/00-preliminaries.md) |
+| Overview / 概览 | 中文初稿完成 | [阅读](translation/consensus/01-overview.md) |
+| LMD-GHOST | 中文初稿完成 | [阅读](translation/consensus/02-lmd-ghost.md) |
+| Casper FFG | 中文初稿完成 | [阅读](translation/consensus/03-casper-ffg.md) |
+| Gasper | 未开始 | - |
+| Issues and Fixes | 未开始 | - |
+| Weak Subjectivity | 未开始 | - |
 
 ## 原作、版本与授权
 
@@ -56,18 +67,21 @@
 ├── GLOSSARY.md                 # 中英文术语表
 ├── CONTRIBUTING.md             # 参与和审阅方式
 ├── LICENSE                     # CC BY-SA 4.0 完整许可证
+├── upgrading-ethereum-consensus-zh.pdf
+│                               # Consensus 前四节中文初稿 PDF
 ├── docs/
 │   ├── TRANSLATION_GUIDE.md    # 翻译与格式规范
 │   └── UPSTREAM.md             # 原文版本和同步记录
 └── translation/
-    └── README.md               # 译文目录说明（正文尚未开始）
+    ├── README.md               # 译文目录与进度
+    └── consensus/              # Consensus 分节中文译文
 ```
 
 本地英文源码副本只用于逐段核对，不属于中文仓库的发布内容。
 
 ## 参与方式
 
-开始翻译前请先阅读 [`CONTRIBUTING.md`](CONTRIBUTING.md) 和 [`GLOSSARY.md`](GLOSSARY.md)。当前阶段优先处理术语、版本说明和翻译准确性；正文将按章节顺序逐步推进。
+参与翻译或审阅前请先阅读 [`CONTRIBUTING.md`](CONTRIBUTING.md) 和 [`GLOSSARY.md`](GLOSSARY.md)。当前优先审阅已完成的四个小节，包括技术准确性、术语一致性和中文表达；后续正文将按章节顺序继续推进。
 
 ## 许可证
 
